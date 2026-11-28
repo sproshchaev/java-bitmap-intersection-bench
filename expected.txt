@@ -1,0 +1,4 @@
+PACKED left=65536 right=65536 intersection=32768 max=98303
+SHIFTED left=65536 right=65536 intersection=32768 max=67076095
+SCATTERED left=65536 right=65536 intersection=32768 max=67076095
+Four edge cases passed

@@ -1,0 +1,22 @@
+name: Check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: liberica
+          java-version: '25'
+          cache: maven
+      - name: Verify intersections and report memory
+        run: ./run.sh
+      - name: Measure intersections in separate JVMs
+        run: |
+          java -jar target/benchmarks.jar -rf csv -rff target/intersection.csv -foe true
+          cat target/intersection.csv
