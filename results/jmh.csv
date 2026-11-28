@@ -1,0 +1,10 @@
+"Benchmark","Mode","Threads","Samples","Score","Score Error (99.9%)","Unit","Param: distribution"
+"dev.prosoft.bitmap.IntersectionBench.bitSet","avgt",1,8,0.579795,0.021525,"us/op",PACKED
+"dev.prosoft.bitmap.IntersectionBench.bitSet","avgt",1,8,567.694435,13.173023,"us/op",SHIFTED
+"dev.prosoft.bitmap.IntersectionBench.bitSet","avgt",1,8,565.961576,8.034802,"us/op",SCATTERED
+"dev.prosoft.bitmap.IntersectionBench.roaring","avgt",1,8,1.959412,0.250730,"us/op",PACKED
+"dev.prosoft.bitmap.IntersectionBench.roaring","avgt",1,8,1.919329,0.143601,"us/op",SHIFTED
+"dev.prosoft.bitmap.IntersectionBench.roaring","avgt",1,8,58.930234,7.544403,"us/op",SCATTERED
+"dev.prosoft.bitmap.IntersectionBench.sortedArray","avgt",1,8,170.961883,10.494263,"us/op",PACKED
+"dev.prosoft.bitmap.IntersectionBench.sortedArray","avgt",1,8,172.014593,4.858978,"us/op",SHIFTED
+"dev.prosoft.bitmap.IntersectionBench.sortedArray","avgt",1,8,172.354767,2.901984,"us/op",SCATTERED

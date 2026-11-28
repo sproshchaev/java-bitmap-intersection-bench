@@ -1,0 +1,4 @@
+distribution,left_bitset_bytes,left_roaring_bytes,left_array_bytes
+PACKED,12320,2224,262160
+SHIFTED,8384544,2224,262160
+SCATTERED,8379096,179448,262160
